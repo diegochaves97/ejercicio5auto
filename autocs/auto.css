@@ -1,0 +1,82 @@
+.contenedorauto {
+    width: 100%;
+    height:150vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(../imagenes-auto/17986.jpg);
+    position: relative;
+    background-size: cover;
+}
+
+.fondomove {
+    animation: fondo 3s infinite linear reverse;
+}
+
+
+.polvo {
+    background-image: url(../imagenes-auto/polvo.png);
+    width: 157.2px;
+    height: 61px;
+    position: absolute;
+    top: 820px;
+    z-index: 100;
+    left: 36%;
+}
+
+
+
+.luces img { 
+    width: 15%;
+    height: auto;
+    position: absolute;
+    bottom: 8.5rem;
+    right: 10rem;
+}
+
+.oculto {
+    display: none;
+}
+
+.carcasa img{ 
+    width: 35%;
+   bottom: 5rem;
+    position: absolute;
+    left: 35rem;
+   
+}
+
+.rueda1 {
+    position: absolute;
+    width: 7%;
+     
+    bottom: 3.5rem;
+    left: 38.3rem;
+    z-index: 1;
+}
+
+.rueda1-move {   
+    animation: ruedaspin 2s infinite linear;
+}
+
+.rueda2  {
+    width: 7%;
+    height: auto;
+    position: absolute;
+    bottom: 3.5rem;
+    left: 56.2rem;
+}
+
+/* .rueda2-move {
+     animation: ruedaspin 2s infinite linear;
+} */
+
+@keyframes ruedaspin {
+    100%{ 
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes fondo {
+100%{background-position-x: 3545px;}    
+}
